@@ -1,0 +1,46 @@
+# GitHub Dark Default, closest 256-colour match (used when TERM is not *-direct)
+uncolor index *
+uncolor header *
+uncolor body *
+
+color normal            color255 color233
+color error             color209 color233
+color warning           color172 color233
+color message           color153 color233
+color prompt            color75 color233
+color status            color255 color235
+color indicator         color231 color26
+color tree              color243 color233
+color tilde             color237 color233
+color markers           color243 color233
+color search            color233 color179
+color options           color75 color233
+color progress          color231 color26
+
+# Sidebar
+color sidebar_background color255 color233
+color sidebar_ordinary   color246 color233
+color sidebar_indicator  color231 color26
+color sidebar_highlight  color255 color237
+color sidebar_new        color75 color233
+color sidebar_divider    color237 color233
+
+# Message list
+color index      color246 color233 "~A"
+color index bold color255 color233 "~U"
+color index      color179 color233 "~F"
+color index      color183 color233 "~T"
+color index      color209 color233 "~D"
+
+# Message
+color hdrdefault  color246 color233
+color header      color215 color233 "^(From|To|Cc|Bcc):"
+color header bold color111 color233 "^Subject:"
+color attachment  color183 color233
+color signature   color243 color233
+color quoted      color114 color233
+color quoted1     color111 color233
+color quoted2     color183 color233
+color quoted3     color215 color233
+color body        color75 color233 "(https?|ftp|mailto)://?[^ \t\r\n<>\"]+"
+color body        color153 color233 "[-a-z_0-9.+]+@[-a-z_0-9.]+"

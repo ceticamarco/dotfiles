@@ -1,0 +1,51 @@
+[colors.primary]
+foreground = "#e6edf3"
+background = "#010409"
+
+[colors.cursor]
+text = "#010409"
+cursor = "#e6edf3"
+
+[colors.selection]
+text = "#e6edf3"
+background = "#264f78"
+
+[colors.normal]
+black = "#1a1a1a"
+red = "#ff1500"
+green = "#39e600"
+yellow = "#ffbf00"
+blue = "#0088ff"
+magenta = "#ff1aff"
+cyan = "#06e8f9"
+white = "#ffffff"
+
+[colors.bright]
+red = "#ff1500"
+green = "#39e600"
+yellow = "#ffbf00"
+blue = "#0088ff"
+magenta = "#ff1aff"
+cyan = "#06e8f9"
+white = "#ffffff"
+
+[env]
+TERM = "xterm-256color"
+
+[cursor.style]
+shape = "underline"
+blinking = "Always"
+
+[font]
+size = 11
+
+[font.normal]
+family = "default-font"
+style = "Bold"
+
+[window]
+opacity = 0.95
+
+[window.dimensions]
+columns = 150
+lines = 40

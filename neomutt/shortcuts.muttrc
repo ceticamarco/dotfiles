@@ -1,0 +1,44 @@
+# When you change something here, update shortcuts.txt too (the "?" screen)
+
+# Let folder names containing spaces be typed in prompts and macros
+bind editor <space> noop
+
+# Help
+macro generic,index,pager,attach,compose,browser ? "<shell-escape>less -R ~/.config/neomutt/shortcuts.txt<enter>" "show my shortcuts"
+bind generic,index,pager <f3> help
+
+# Go to folder ("g" was reply-all, which is now "R")
+bind index,pager g noop
+macro index,pager gi "<change-folder>=INBOX<enter>"                     "go to Inbox"
+macro index,pager gd "<change-folder>=[Gmail]/Drafts<enter>"             "go to Drafts"
+macro index,pager go "<change-folder>=[Gmail]/Sent Mail<enter>"     "go to Sent"
+macro index,pager ga "<change-folder>=[Gmail]/All Mail<enter>"  "go to All Mail"
+macro index,pager gs "<change-folder>=[Gmail]/Spam<enter>"              "go to Spam"
+macro index,pager gt "<change-folder>=[Gmail]/Trash<enter>"           "go to Trash"
+
+# Moving around
+bind index gg first-entry
+bind index G  last-entry
+bind pager gg top
+bind pager G  bottom
+bind pager j  next-line
+bind pager k  previous-line
+bind pager J  next-entry
+bind pager K  previous-entry
+
+# Sidebar
+bind index,pager B    sidebar-toggle-visible
+bind index,pager \Cn  sidebar-next
+bind index,pager \Cp  sidebar-prev
+bind index,pager \Co  sidebar-open
+
+# Messages
+bind index,pager R group-reply
+macro index,pager A "<save-message>=[Gmail]/All Mail<enter>" "archive"
+macro index,pager S "<save-message>=[Gmail]/Spam<enter>"             "mark as spam"
+macro index M "<tag-pattern>~U<enter><tag-prefix-cond><clear-flag>N<end-cond><untag-pattern>~A<enter>" "mark everything as read"
+macro index,pager H "<view-attachments><search>html<enter><view-mailcap><exit>" "open HTML message in the browser"
+
+# Searching ("=b" is run by Gmail, so nothing is downloaded)
+macro index \\ "<limit>=b " "search inside messages"
+macro index X  "<limit>all<enter>" "clear the search filter"

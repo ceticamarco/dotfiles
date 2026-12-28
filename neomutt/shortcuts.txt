@@ -1,0 +1,29 @@
+
+  NEOMUTT SHORTCUTS                        q closes this screen, F3 lists everything
+
+  FOLDERS                                  READING
+    g i     📥 Inbox                         Enter   open message
+    g d     📝 Drafts                        j / k   down / up
+    g o     📤 Sent                          J / K   next / previous message
+    g a     📦 All Mail                      Space   next page
+    g s     🚫 Spam                          g g     go to the top
+    g t     🚮 Trash                         G       go to the bottom
+    B       show / hide the sidebar          v       list attachments (s saves one)
+    Ctrl-n  next folder in the sidebar       H       open HTML in the browser
+    Ctrl-p  previous folder                  q       back / quit
+    Ctrl-o  open the selected folder
+
+  WRITING                                  ORGANIZING
+    m       new message                      d / u   delete / undelete
+    r       reply                            A       archive
+    R       reply to all                     S       mark as spam
+    f       forward                          F       star / unstar
+    y       send (after editing)             N       mark as read / unread
+    a       attach a file (after editing)    M       mark everything as read
+    P       save as draft (after editing)    t       tag a message
+    m       resume a draft, if you have any  ;       apply next key to tagged ones
+                                             $       apply pending changes now
+  SEARCHING
+    /       search sender and subject        l       filter the list (e.g. ~f anna)
+    n       next result                      \       search inside messages
+                                             X       clear the filter

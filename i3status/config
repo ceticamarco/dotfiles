@@ -1,0 +1,36 @@
+# i3status configuration, see `man i3status`
+
+general {
+    output_format = "i3bar"
+    colors = true
+    color_good = "#dddddd"
+    color_degraded = "#e5c07b"
+    color_bad = "#e06c75"
+    interval = 5
+}
+
+order += "volume master"
+order += "battery 0"
+order += "tztime local"
+
+volume master {
+    format = "🔊  %volume"
+    format_muted = "🔇  muted"
+    device = "default"
+    separator_block_width = 20
+}
+
+# Turns red below 15% when running on battery
+battery 0 {
+    format = "🔋  %percentage"
+    format_percentage = "%.0f%s"
+    format_down = ""
+    last_full_capacity = true
+    low_threshold = 15
+    threshold_type = "percentage"
+    separator_block_width = 40
+}
+
+tztime local {
+    format = "📅  %Y-%m-%d %H:%M  "
+}

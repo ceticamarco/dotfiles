@@ -1,0 +1,10 @@
+# Turn off the builtin display when the external one is connected (HDMI or USB-C)
+profile external {
+    output eDP-1 disable
+    output "*" enable position 0,0
+}
+
+# Use builtin one when no external display is available
+profile builtin {
+    output eDP-1 enable position 0,0
+}

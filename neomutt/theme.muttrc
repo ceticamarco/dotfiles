@@ -1,0 +1,46 @@
+# GitHub Dark Default, exact colours (needs TERM=xterm-direct)
+uncolor index *
+uncolor header *
+uncolor body *
+
+color normal            "#e6edf3" "#0d1117"
+color error             "#ff7b72" "#0d1117"
+color warning           "#d29922" "#0d1117"
+color message           "#a5d6ff" "#0d1117"
+color prompt            "#58a6ff" "#0d1117"
+color status            "#e6edf3" "#21262d"
+color indicator         "#ffffff" "#1f6feb"
+color tree              "#6e7681" "#0d1117"
+color tilde             "#30363d" "#0d1117"
+color markers           "#6e7681" "#0d1117"
+color search            "#0d1117" "#e3b341"
+color options           "#58a6ff" "#0d1117"
+color progress          "#ffffff" "#1f6feb"
+
+# Sidebar
+color sidebar_background "#e6edf3" "#0d1117"
+color sidebar_ordinary   "#8b949e" "#0d1117"
+color sidebar_indicator  "#ffffff" "#1f6feb"
+color sidebar_highlight  "#e6edf3" "#30363d"
+color sidebar_new        "#58a6ff" "#0d1117"
+color sidebar_divider    "#30363d" "#0d1117"
+
+# Message list
+color index      "#8b949e" "#0d1117" "~A"
+color index bold "#e6edf3" "#0d1117" "~U"
+color index      "#e3b341" "#0d1117" "~F"
+color index      "#d2a8ff" "#0d1117" "~T"
+color index      "#ff7b72" "#0d1117" "~D"
+
+# Message
+color hdrdefault  "#8b949e" "#0d1117"
+color header      "#ffa657" "#0d1117" "^(From|To|Cc|Bcc):"
+color header bold "#79c0ff" "#0d1117" "^Subject:"
+color attachment  "#d2a8ff" "#0d1117"
+color signature   "#6e7681" "#0d1117"
+color quoted      "#7ee787" "#0d1117"
+color quoted1     "#79c0ff" "#0d1117"
+color quoted2     "#d2a8ff" "#0d1117"
+color quoted3     "#ffa657" "#0d1117"
+color body        "#58a6ff" "#0d1117" "(https?|ftp|mailto)://?[^ \t\r\n<>\"]+"
+color body        "#a5d6ff" "#0d1117" "[-a-z_0-9.+]+@[-a-z_0-9.]+"

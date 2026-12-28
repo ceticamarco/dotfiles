@@ -1,0 +1,107 @@
+# Marco Cetica's NeoMutt setup
+
+#
+# Identity
+#
+set real_name = "<YOUR_NAME>"
+set from = "<YOUR_EMAIL>"
+set use_from = yes
+set envelope_from = yes
+
+#
+# Gmail: reading (IMAP) and sending (SMTP), both with OAuth2
+#
+set my_token_cmd = "python ~/.config/neomutt/mutt_oauth2.py ~/.config/neomutt/gmail.tokens"
+
+set imap_user = "<YOUR_EMAIL>"
+set imap_authenticators = "xoauth2"
+set imap_oauth_refresh_command = "$my_token_cmd"
+
+set smtp_url = "smtps://<YOUR_EMAIL>@smtp.gmail.com:465/"
+set smtp_authenticators = "xoauth2"
+set smtp_oauth_refresh_command = "$my_token_cmd"
+
+set ssl_force_tls = yes
+set ssl_ca_certificates_file = "/etc/ssl/certs/ca-certificates.crt"
+set imap_keep_alive = 300
+set mail_check = 60
+set timeout = 30
+
+#
+# Folders (the paths are Gmail's own names, the labels are only for display)
+#
+set folder = "imaps://imap.gmail.com/"
+set spool_file = "+INBOX"
+set postponed = "+[Gmail]/Drafts"
+set trash = "+[Gmail]/Trash"
+unset record    # Gmail already saves a copy of what you send
+
+named-mailboxes "📥 Inbox"    "+INBOX"
+named-mailboxes "📝 Drafts"   "+[Gmail]/Drafts"
+named-mailboxes "📤 Sent"     "+[Gmail]/Sent Mail"
+named-mailboxes "📦 All Mail" "+[Gmail]/All Mail"
+named-mailboxes "🚫 Spam"     "+[Gmail]/Spam"
+named-mailboxes "🚮 Trash"    "+[Gmail]/Trash"
+
+# Cache headers only: messages are never stored on disk
+set header_cache = "~/.cache/neomutt/headers/"
+
+#
+# Message list
+#
+set use_threads = threads
+set sort = reverse-last-date
+set sort_aux = date
+set index_format = "%4C %Z  %[%d %b %y  %H:%M]  %-24.24F  %s"
+set mark_old = no
+set menu_scroll = yes
+set mail_check_stats = yes
+set delete = yes
+set quit = yes
+set confirm_append = no
+set wait_key = no
+
+#
+# Sidebar and status bar
+#
+set sidebar_visible = yes
+set sidebar_width = 22
+set sidebar_format = " %D%* %<N?%N >"
+set sidebar_divider_char = "│"
+set mail_check_stats_interval = 120
+set status_on_top = no
+set status_format = " %D  %m messages%<n?, %n new>%<d?, %d to delete>%<t?, %t tagged>%<V?  [%V]>%>  ? shortcuts  %P "
+set pager_format = " %n: %s%*  %P "
+
+#
+# Reading
+#
+set mailcap_path = "~/.config/neomutt/mailcap"
+auto_view text/html
+alternative_order text/plain text/enriched text/html
+set pager_index_lines = 8
+set pager_context = 3
+set pager_stop = yes
+set smart_wrap = yes
+set markers = no
+set tilde = yes
+
+#
+# Writing
+#
+set editor = "env TERM=xterm-256color nvim"
+set edit_headers = yes
+set include = yes
+set fast_reply = yes
+set reverse_name = yes
+set send_charset = "us-ascii:utf-8"
+set abort_noattach = ask-yes
+set abort_noattach_regex = "\\<(attach|attached|attachments?|allego|allegat[oaie])\\>"
+
+# Contacts saved with "a" go here
+set alias_file = "~/.config/neomutt/aliases"
+source ~/.config/neomutt/aliases
+
+# Exact colours if the terminal type allows it, closest match otherwise
+source `case "$TERM" in *-direct*) echo ~/.config/neomutt/theme.muttrc;; *) echo ~/.config/neomutt/theme-256.muttrc;; esac`
+source ~/.config/neomutt/shortcuts.muttrc
