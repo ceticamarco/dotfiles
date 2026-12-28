@@ -1,0 +1,14 @@
+HOST     = 0
+OS       = 1
+UPTIME   = 1
+CPU      = 1
+MEMORY   = 1
+DISK     = 1
+IP       = 1
+LOGO     = 1
+BARS     = 0
+SHELL    = 1
+TERMINAL = 0
+DESKTOP  = 1
+INIT     = 1
+BATTERY  = 1

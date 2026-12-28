@@ -1,5 +1,7 @@
 # 🗃️ Dotfiles
 
+![](.screen.jpg)
+
 Various configuration files for my Arch Linux laptop. The main features are: 
 [Sway](https://swaywm.org) and [Alacritty](https://alacritty.org/), [Neovim](https://neovim.io/)
 as the editor and [Neomutt](https://neomutt.org/) to write and receive emails.
@@ -14,7 +16,8 @@ it. Below, you can find the list of available sections:
 - [Terminal](alacritty/);    
 - [Fonts](fontconfig/);  
 - [NeoVim](neovim/);  
-- [Neomutt](neomutt/).
+- [Neomutt](neomutt/);  
+- [zFetch](zfetch/).
 
 
 ## Set up a new machine

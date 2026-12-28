@@ -9,6 +9,7 @@ i3status
 kanshi
 alacritty
 grim
+imv
 playerctl
 brightnessctl
 xorg-xwayland
@@ -22,6 +23,7 @@ gnome-keyring
 libappindicator
 pavucontrol
 tumbler
+ffmpegthumbnailer
 
 #
 # Fonts

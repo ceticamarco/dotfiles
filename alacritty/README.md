@@ -1,4 +1,4 @@
-# 🚀 Alacritty
+# 🐚 Alacritty
 
 The terminal emulator I use is [alacritty](https://alacritty.org). I've configured it with a dark background
 close to GitHub's theme and slight transparency.
