@@ -7,7 +7,7 @@ bind editor <space> noop
 macro generic,index,pager,attach,compose,browser ? "<shell-escape>less -R ~/.config/neomutt/shortcuts.txt<enter>" "show my shortcuts"
 bind generic,index,pager <f3> help
 
-# Go to folder ("g" was reply-all, which is now "R")
+# Go to folder
 bind index,pager g noop
 macro index,pager gi "<change-folder>=INBOX<enter>"                     "go to Inbox"
 macro index,pager gd "<change-folder>=[Gmail]/Drafts<enter>"             "go to Drafts"

@@ -81,8 +81,8 @@ Preferred OAuth2 flow (from ['localhostauthcode', 'devicecode']): localhostauthc
 Account e-mail address: <YOUR_EMAIL_ADDRESS>
 ```
 
-After this last question, it gives you a link to open in the browser where you can grant access to your account.
-Once done, the token should be available in the encrypted file `gmail.tokens`. Let's test it:
+After this last question, the script gives you a link to open in the browser where you can grant access to your account.
+Once done, the token should be available inside `gmail.tokens`. Let's test it:
 
 ```sh
 $ python3 mutt_oauth2.py ~/.config/neomutt/gmail.tokens --verbose --test

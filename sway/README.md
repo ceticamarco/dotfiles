@@ -3,9 +3,9 @@
 The window manager I use is Sway. I start it directly from the TTY, meaning that I don't use a graphical login manager. It works
 together with three other parts of this configuration:
 
-- [i3status](../i3status/): for the status bar;  
-- [kanshi](../kanshi/): to automatically switch between built-in and external displays;  
-- [fontconfig](../fontconfig/): to configure the system fonts.
+- [i3status](../i3status/README.md): for the status bar;  
+- [kanshi](../kanshi/README.md): to automatically switch between built-in and external displays;  
+- [fontconfig](../fontconfig/README.md): to configure the system fonts.
 
 ## Installing
 The dotfiles of this component consist of a single configuration file that can be installed with the following commands:

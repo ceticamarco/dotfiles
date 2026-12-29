@@ -9,15 +9,15 @@ as the editor and [Neomutt](https://neomutt.org/) to write and receive emails.
 Each component has its own folder with a dedicated README that explains how to install and configure
 it. Below, you can find the list of available sections:
 
-- [Packages](packages/);  
-- [Sway WM](sway/);  
-- [Status bar](i3status/);  
-- [Displays](kanshi/);  
-- [Terminal](alacritty/);    
-- [Fonts](fontconfig/);  
-- [NeoVim](neovim/);  
-- [Neomutt](neomutt/);  
-- [zFetch](zfetch/).
+- [Packages](packages/README.md);  
+- [Sway WM](sway/README.md);  
+- [Status bar](i3status/README.md);  
+- [Displays](kanshi/README.md);  
+- [Terminal](alacritty/README.md);
+- [Fonts](fontconfig/README.md);  
+- [NeoVim](neovim/README.md);  
+- [Neomutt](neomutt/README.md);  
+- [zFetch](zfetch/README.md).
 
 
 ## Set up a new machine

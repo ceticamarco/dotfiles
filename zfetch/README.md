@@ -1,7 +1,6 @@
 # 📊 zFetch
 
-My system fetcher of choice is [zFetch](https://github.com/ceticamarco/zfetch), which was
-built by me from scratch in C.
+The system fetcher I use is [zFetch](https://github.com/ceticamarco/zfetch), a tool I built from the ground up in C.
 
 ## Installation
 To install the configuration file, issue the following commands:

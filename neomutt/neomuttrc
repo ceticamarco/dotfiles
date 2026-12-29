@@ -9,7 +9,7 @@ set use_from = yes
 set envelope_from = yes
 
 #
-# Gmail: reading (IMAP) and sending (SMTP), both with OAuth2
+# Gmail settings. Read emails with IMAP and send them with with SMTP.
 #
 set my_token_cmd = "python ~/.config/neomutt/mutt_oauth2.py ~/.config/neomutt/gmail.tokens"
 
@@ -28,7 +28,7 @@ set mail_check = 60
 set timeout = 30
 
 #
-# Folders (the paths are Gmail's own names, the labels are only for display)
+# Folders
 #
 set folder = "imaps://imap.gmail.com/"
 set spool_file = "+INBOX"
@@ -43,7 +43,7 @@ named-mailboxes "📦 All Mail" "+[Gmail]/All Mail"
 named-mailboxes "🚫 Spam"     "+[Gmail]/Spam"
 named-mailboxes "🚮 Trash"    "+[Gmail]/Trash"
 
-# Cache headers only: messages are never stored on disk
+# Cache location for the message’s headers
 set header_cache = "~/.cache/neomutt/headers/"
 
 #
@@ -102,6 +102,6 @@ set abort_noattach_regex = "\\<(attach|attached|attachments?|allego|allegat[oaie
 set alias_file = "~/.config/neomutt/aliases"
 source ~/.config/neomutt/aliases
 
-# Exact colours if the terminal type allows it, closest match otherwise
+# Exact colours if the terminal type allows it or the closest match otherwise
 source `case "$TERM" in *-direct*) echo ~/.config/neomutt/theme.muttrc;; *) echo ~/.config/neomutt/theme-256.muttrc;; esac`
 source ~/.config/neomutt/shortcuts.muttrc
