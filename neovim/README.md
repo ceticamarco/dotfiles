@@ -6,6 +6,7 @@ This is my personal NeoVim configuration. It consists of a single `init.lua` wit
 - Completion;   
 - File tree;  
 - Project-wide search;  
+- Git signs;  
 - Markdown support.
 
 ## Installation
@@ -39,6 +40,8 @@ Most shortcuts begin with the *leader* key which is the backslash character (`\`
 - `<leader> + tl`: go to the next tab;
 - `<leader> + th`: go to the previous tab;  
 - `<leader> + tm`: enable table mode (for Markdown);  
+- `<leader> + gp`: preview the git change under the cursor;  
+- `<leader> + gd`: show the git diff of the current file side by side;  
 - `<leader> + z`: toggle Zen mode;  
 - `<Esc><Esc>`: clear current search highlighting.
 

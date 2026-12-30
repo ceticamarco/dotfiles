@@ -47,6 +47,9 @@ Plug("hrsh7th/cmp-path")
 Plug("nvim-lua/plenary.nvim")
 Plug("nvim-telescope/telescope.nvim")
 
+-- Git
+Plug("lewis6991/gitsigns.nvim")
+
 -- Zen mode
 Plug("folke/zen-mode.nvim")
 
@@ -80,6 +83,13 @@ require("lualine").setup({
 -- NERDTree
 --
 vim.keymap.set("n", "<leader>b", "<cmd>NERDTreeToggle<CR>", { silent = true, desc = "Toggle NERDTree" })
+
+--
+-- Git signs
+--
+require("gitsigns").setup()
+vim.keymap.set("n", "<leader>gp", "<cmd>Gitsigns preview_hunk<CR>", { silent = true, desc = "Preview git change" })
+vim.keymap.set("n", "<leader>gd", "<cmd>Gitsigns diffthis<CR>", { silent = true, desc = "Diff current file" })
 
 --
 -- Zen Mode

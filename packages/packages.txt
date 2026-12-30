@@ -130,7 +130,7 @@ firefox
 chromium
 thunar
 celluloid
-evince
+papers
 keepassxc
 transmission-gtk
 webp-pixbuf-loader
