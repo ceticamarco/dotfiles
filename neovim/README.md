@@ -40,6 +40,7 @@ Most shortcuts begin with the *leader* key which is the backslash character (`\`
 - `<leader> + tl`: go to the next tab;
 - `<leader> + th`: go to the previous tab;  
 - `<leader> + tm`: enable table mode (for Markdown);  
+- `<leader> + d`: show the diff of two files;  
 - `<leader> + gp`: preview the git change under the cursor;  
 - `<leader> + gd`: show the git diff of the current file side by side;  
 - `<leader> + z`: toggle Zen mode;  

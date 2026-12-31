@@ -68,6 +68,8 @@ vim.call("plug#end")
 -- Themes
 --
 vim.cmd.colorscheme("github_dark_default")
+vim.api.nvim_set_hl(0, "TabLineSel", { fg = "#ffffff", bg = "#0d419d", bold = true })
+vim.api.nvim_set_hl(0, "TabLine", { fg = "#efdcdc", bg = "#4d4d4d" })
 
 require("lualine").setup({
   options = {
@@ -90,6 +92,37 @@ vim.keymap.set("n", "<leader>b", "<cmd>NERDTreeToggle<CR>", { silent = true, des
 require("gitsigns").setup()
 vim.keymap.set("n", "<leader>gp", "<cmd>Gitsigns preview_hunk<CR>", { silent = true, desc = "Preview git change" })
 vim.keymap.set("n", "<leader>gd", "<cmd>Gitsigns diffthis<CR>", { silent = true, desc = "Diff current file" })
+
+--
+-- Diff of two files
+--
+vim.api.nvim_create_user_command("Diff", function(opts)
+  if #opts.fargs ~= 2 then
+    vim.notify("Usage: :Diff <FIRST_FILE> <SECOND_FILE>", vim.log.levels.ERROR)
+    return
+  end
+  local first, second = vim.fs.normalize(opts.fargs[1]), vim.fs.normalize(opts.fargs[2])
+  local result = vim.system({ "diff", "-u", "--", first, second }, { text = true }):wait()
+  if result.code > 1 then
+    vim.notify(vim.trim(result.stderr), vim.log.levels.ERROR)
+    return
+  elseif result.code == 0 then
+    vim.notify("The files are identical")
+    return
+  end
+
+  -- Use the current buffer if it's empty or a :vsplit otherwise
+  local empty = vim.api.nvim_buf_get_name(0) == "" and not vim.bo.modified and vim.bo.buftype == ""
+  vim.cmd(empty and "enew" or "vnew")
+  local lines = vim.split(result.stdout, "\n")
+  table.remove(lines) -- empty string after the last newline
+  vim.api.nvim_buf_set_lines(0, 0, -1, false, lines)
+  vim.bo.buftype = "nofile"
+  vim.bo.bufhidden = "wipe"
+  vim.bo.swapfile = false
+  vim.bo.filetype = "diff"
+end, { nargs = "+", complete = "file", desc = "Show the diff of two files" })
+vim.keymap.set("n", "<leader>d", ":Diff ", { desc = "Diff two files" })
 
 --
 -- Zen Mode
